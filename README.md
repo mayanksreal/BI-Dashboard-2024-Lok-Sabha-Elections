@@ -1,4 +1,4 @@
-![Project Banner](images/report.jpg)
+![Project Banner](images/report.png)
 
 ## Overview
 
